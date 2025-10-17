@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-photo",
+      "description": "A placeholder image for the user's profile picture.",
+      "imageUrl": "https://picsum.photos/seed/4543/200/200",
+      "imageHint": "professional portrait"
+    }
+  ]
 }
